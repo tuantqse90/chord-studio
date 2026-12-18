@@ -63,7 +63,8 @@ library.
 - Testing and paper need no account and no wallet.
 - A key you bring stays in the Mac's Keychain, behind Touch ID. Chord never sees it.
 - The app signs only swaps on Chord's router and approvals for it, inside the caps you set.
-- A bot's code never sees the key. A bot can lose money: start on paper, then small.
+- A bot's code never sees the key.
+- Live is new in this version, and a bot can lose money. Start on paper, then with small orders.
 
 ## This repository
 
