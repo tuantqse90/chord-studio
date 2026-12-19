@@ -49,8 +49,8 @@ press Open Anyway. The app carries its own Python.
 ### Linux, or any machine with Python 3.10
 
 ```
-pip install https://github.com/tuantqse90/chord-studio/releases/download/v0.1.0/chord_studio-0.1.0-py3-none-any.whl
-curl -LO https://github.com/tuantqse90/chord-studio/releases/download/v0.1.0/rsi_dip.py
+pip install https://github.com/tuantqse90/chord-studio/releases/download/v0.1.1/chord_studio-0.1.1-py3-none-any.whl
+chord-studio templates rsi_dip
 chord-studio test rsi_dip.py
 chord-studio serve --headless
 ```
